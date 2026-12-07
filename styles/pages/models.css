@@ -3,6 +3,14 @@
    .project-content and .project-title from styles/index/projects.css;
    this file only adds the model-specific icon links. */
 
+/* Island renders are 1000x544 (1.84:1); matching the box to that ratio
+   (instead of the shared fixed 200px height) keeps the subjects unclipped,
+   while 16:9 and 1.7:1 images lose at most a few percent of an edge. */
+#models-page .project-thumbnail {
+    height: auto;
+    aspect-ratio: 1000 / 544;
+}
+
 /* Row of round icon links under the title. */
 .model-links {
     display: flex;
