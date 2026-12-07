@@ -33,6 +33,11 @@
     display: block;
 }
 
+.project-thumbnail img.cover-art {
+    object-fit: contain;
+    object-position: center;
+}
+
 .project-content {
     padding: 1.5rem;
     display: flex;

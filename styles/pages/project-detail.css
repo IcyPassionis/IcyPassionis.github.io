@@ -42,6 +42,10 @@
     display: block;
 }
 
+.detail-hero img.cover-art {
+    object-fit: contain;
+}
+
 .detail-panel {
     max-width: 900px;
     margin-left: auto;
