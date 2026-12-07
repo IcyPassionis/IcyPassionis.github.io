@@ -84,6 +84,18 @@
     overflow-wrap: break-word;
 }
 
+/* Inline text link inside a detail panel: accent lavender, underlined */
+.detail-link {
+    color: hsl(var(--accent-h), 62%, 68%);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+    transition: color 0.2s ease;
+}
+
+.detail-link:hover {
+    color: hsl(258, 82%, 88%);
+}
+
 .detail-list {
     list-style: none;
     padding: 0;
