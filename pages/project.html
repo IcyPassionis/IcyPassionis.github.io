@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
   <meta charset="UTF-8">
-  <title>Projects</title>
+  <title data-i18n="common.projects">Projects</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
@@ -21,13 +21,13 @@
       <a class="navbar-button navbar-button-text navbar-text-important" href="../index.html">Portfolyocuk</a>
       <div id="navbar_right">
         <div id="navbar_menu">
-          <a class="navbar-button navbar-button-text" href="../pages/project.html"> Projects </a>
-          <a class="navbar-button navbar-button-text" href="../pages/model.html"> Models </a>
-          <a class="navbar-button navbar-button-text" href="../pages/music.html"> Music </a>
+          <a class="navbar-button navbar-button-text" href="../pages/project.html" data-i18n="nav.projects"> Projects </a>
+          <a class="navbar-button navbar-button-text" href="../pages/model.html" data-i18n="nav.models"> Models </a>
+          <a class="navbar-button navbar-button-text" href="../pages/music.html" data-i18n="nav.music"> Music </a>
         </div>
         <div class="navbar-language">
           <button class="navbar-button navbar-button-text navbar-language-button" id="navbar_language-button"
-            aria-label="Select language">
+            aria-label="Select language" data-i18n-attr="aria-label:nav.select_language">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path stroke="none" d="M0 0h24v24H0z" fill="none" />
@@ -54,7 +54,7 @@
             </button>
           </div>
         </div>
-        <button id="navbar_mobile-menu" class="navbar-mobile-menu-button" aria-label="Toggle menu">
+        <button id="navbar_mobile-menu" class="navbar-mobile-menu-button" aria-label="Toggle menu" data-i18n-attr="aria-label:nav.toggle_menu">
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path stroke="none" d="M0 0h24v24H0z" fill="none" />
@@ -63,157 +63,163 @@
           </svg>
         </button>
         <div id="navbar_mobile-dropdown" class="navbar-mobile-dropdown">
-          <a class="navbar-button navbar-button-text" href="../pages/project.html"> Projects </a>
-          <a class="navbar-button navbar-button-text" href="../pages/model.html"> Models </a>
-          <a class="navbar-button navbar-button-text" href="../pages/music.html"> Music </a>
+          <a class="navbar-button navbar-button-text" href="../pages/project.html" data-i18n="nav.projects"> Projects </a>
+          <a class="navbar-button navbar-button-text" href="../pages/model.html" data-i18n="nav.models"> Models </a>
+          <a class="navbar-button navbar-button-text" href="../pages/music.html" data-i18n="nav.music"> Music </a>
         </div>
       </div>
     </div>
   </div>
 
   <div id="projects-page" class="margin-main">
-    <h1 class="text-align-center h1-shadow margin-bottom-medium margin-top-large">Projects</h1>
-    <div class="text-align-center text-medium text-regular-shadow text-medium-weight margin-bottom-large">
+    <h1 class="text-align-center h1-shadow margin-bottom-medium margin-top-large" data-i18n="common.projects">Projects</h1>
+    <div class="text-align-center text-medium text-regular-shadow text-medium-weight margin-bottom-large" data-i18n="projects.page.things_i_have_designed">
       Things I have designed, built and shipped
     </div>
 
     <div class="project_filter-box margin-bottom-medium">
       <div class="project_filter-dropdown">
         <button class="project_filter-box-button" onclick="toggleProjectFilterDropdown()">
-          <span>Filter</span>
+          <span data-i18n="common.filter">Filter</span>
           <svg class="project_filter-chevron" width="12" height="8" viewBox="0 0 12 8" fill="none">
             <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" />
           </svg>
         </button>
         <div id="project-filter-dropdown" class="project_filter-dropdown-content">
-          <div class="project_filter-dropdown-header">Filter by category</div>
+          <div class="project_filter-dropdown-header" data-i18n="common.filter_by_category">Filter by category</div>
           <div class="project_filter-dropdown-tags">
-            <button class="project_filter-tag">
+            <button class="project_filter-tag" data-filter="Game related">
               <span class="project_filter-tag-check"></span>
-              <span>Game related</span>
+              <span data-i18n="projects.project_filter.game_related">Game related</span>
             </button>
-            <button class="project_filter-tag">
+            <button class="project_filter-tag" data-filter="Application">
               <span class="project_filter-tag-check"></span>
-              <span>Application</span>
+              <span data-i18n="projects.project_filter.application">Application</span>
             </button>
-            <button class="project_filter-tag">
+            <button class="project_filter-tag" data-filter="Web related">
               <span class="project_filter-tag-check"></span>
-              <span>Web related</span>
+              <span data-i18n="projects.project_filter.web_related">Web related</span>
             </button>
           </div>
           <div class="project_filter-dropdown-footer">
-            <button class="project_filter-clear" onclick="clearProjectFilters(event)">Clear all</button>
+            <button class="project_filter-clear" onclick="clearProjectFilters(event)" data-i18n="common.clear_all">Clear all</button>
           </div>
         </div>
       </div>
-      <div class="project-text-primary text-high-weight"><span id="project-count">8</span> projects</div>
+      <div class="project-text-primary text-high-weight"><span id="project-count">8</span> <span data-i18n="projects.count_suffix">projects</span></div>
     </div>
 
     <div class="project_grid-box">
       <div class="project-box" data-category="Game related">
         <div class="project-thumbnail">
-          <img src="../images/IslandProject.avif" alt="Island Project Screenshot" />
+          <img src="../images/IslandProject.avif" alt="Island Project Screenshot" data-i18n-attr="alt:projects.page.island_project.alt" />
         </div>
         <div class="project-content">
-          <div class="project-tag">Game related</div>
+          <div class="project-tag" data-i18n="projects.project_filter.game_related">Game related</div>
           <h3 class="project-title">Island Project</h3>
-          <p class="project-description">A low-poly island colony game in Godot and C#. Seeded island generation,
+          <p class="project-description" data-i18n="projects.page.island_project.desc">A low-poly island colony game in Godot and C#. Seeded island generation,
             handmade models and a full day/night cycle.</p>
-          <a href="../pages/projects/island-project.html" class="project-button">Go to Page</a>
+          <a href="../pages/projects/island-project.html" class="project-button" data-i18n="common.go_to_page">Go to Page</a>
         </div>
       </div>
 
       <div class="project-box" data-category="Application">
         <div class="project-thumbnail">
-          <img src="../images/Med-Tracker.avif" alt="Med-Tracker Screenshot" />
+          <img src="../images/Med-Tracker.avif" alt="Med-Tracker Screenshot" data-i18n-attr="alt:common.med_tracker_screenshot" />
         </div>
         <div class="project-content">
-          <div class="project-tag">Application</div>
+          <div class="project-tag" data-i18n="projects.project_filter.application">Application</div>
           <h3 class="project-title">Med-Tracker</h3>
-          <p class="project-description">A medication tracking application built with Rust and Iced.</p>
-          <a href="../pages/projects/med-tracker.html" class="project-button">Go to Page</a>
+          <p class="project-description" data-i18n="common.a_medication_tracking_application_built_with_rust">A medication tracking application built with Rust and Iced.</p>
+          <a href="../pages/projects/med-tracker.html" class="project-button" data-i18n="common.go_to_page">Go to Page</a>
         </div>
       </div>
 
       <div class="project-box" data-category="Game related">
         <div class="project-thumbnail">
-          <img src="../images/Lively.avif" alt="Lively cover art" class="cover-art" />
+          <img src="../images/Lively.avif" alt="Lively cover art" class="cover-art" data-i18n-attr="alt:common.lively_cover_art" />
         </div>
         <div class="project-content">
-          <div class="project-tag">Game related</div>
+          <div class="project-tag" data-i18n="projects.project_filter.game_related">Game related</div>
           <h3 class="project-title">Lively</h3>
-          <p class="project-description">A text-based life simulator game built in Unity. In closed testing on Android, coming to Steam.</p>
-          <a href="../pages/projects/lively.html" class="project-button">Go to Page</a>
+          <p class="project-description" data-i18n="projects.page.lively.desc">A text-based life simulator game built in Unity. In closed testing on Android, coming to Steam.</p>
+          <a href="../pages/projects/lively.html" class="project-button" data-i18n="common.go_to_page">Go to Page</a>
         </div>
       </div>
 
       <div class="project-box" data-category="Game related">
         <div class="project-thumbnail">
-          <img src="../images/StrawberryClicker.avif" alt="Strawberry Clicker cover art" class="cover-art" />
+          <img src="../images/StrawberryClicker.avif" alt="Strawberry Clicker cover art" class="cover-art" data-i18n-attr="alt:common.strawberry_clicker_cover_art" />
         </div>
         <div class="project-content">
-          <div class="project-tag">Game related</div>
+          <div class="project-tag" data-i18n="projects.project_filter.game_related">Game related</div>
           <h3 class="project-title">Strawberry Clicker</h3>
-          <p class="project-description">A pixel-art idle clicker built with Godot and C#. Grow a single strawberry into a
+          <p class="project-description" data-i18n="projects.page.strawberry_clicker.desc">A pixel-art idle clicker built with Godot and C#. Grow a single strawberry into a
             full garden and protect the harvest from spoilage.</p>
-          <a href="../pages/projects/strawberry-clicker.html" class="project-button">Go to Page</a>
+          <a href="../pages/projects/strawberry-clicker.html" class="project-button" data-i18n="common.go_to_page">Go to Page</a>
         </div>
       </div>
 
       <div class="project-box" data-category="Game related">
         <div class="project-thumbnail">
-          <img src="../images/TutkusLiteEngine.avif" alt="Tutku's Lite Game Engine Screenshot" />
+          <img src="../images/TutkusLiteEngine.avif" alt="Tutku's Lite Game Engine Screenshot" data-i18n-attr="alt:common.tutku_s_lite_game_engine_screenshot" />
         </div>
         <div class="project-content">
-          <div class="project-tag">Game related</div>
+          <div class="project-tag" data-i18n="projects.project_filter.game_related">Game related</div>
           <h3 class="project-title">Tutku's Lite Game Engine</h3>
-          <p class="project-description">A game engine focused on low poly graphics and tycoon games, developed on the
+          <p class="project-description" data-i18n="projects.page.tutku_s_lite_game.desc">A game engine focused on low poly graphics and tycoon games, developed on the
             raylib library.</p>
-          <a href="../pages/projects/tutkus-lite-engine.html" class="project-button">Go to Page</a>
+          <a href="../pages/projects/tutkus-lite-engine.html" class="project-button" data-i18n="common.go_to_page">Go to Page</a>
         </div>
       </div>
 
       <div class="project-box" data-category="Application">
         <div class="project-thumbnail">
-          <img src="../images/I3EwwDock.avif" alt="i3-eww dock screenshot" />
+          <img src="../images/I3EwwDock.avif" alt="i3-eww dock screenshot" data-i18n-attr="alt:common.i3_eww_dock_screenshot" />
         </div>
         <div class="project-content">
-          <div class="project-tag">Application</div>
+          <div class="project-tag" data-i18n="projects.project_filter.application">Application</div>
           <h3 class="project-title">i3-eww Dock</h3>
-          <p class="project-description">A customizable dock and widget setup for the i3 window manager, built with
+          <p class="project-description" data-i18n="projects.page.i3_eww_dock.desc">A customizable dock and widget setup for the i3 window manager, built with
             ElKowars wacky widgets.</p>
-          <a href="../pages/projects/i3-eww-dock.html" class="project-button">Go to Page</a>
+          <a href="../pages/projects/i3-eww-dock.html" class="project-button" data-i18n="common.go_to_page">Go to Page</a>
         </div>
       </div>
 
       <div class="project-box" data-category="Web related">
         <div class="project-thumbnail">
-          <img src="../images/Portfolio.avif" alt="Portfolio Website screenshot" />
+          <img src="../images/Portfolio.avif" alt="Portfolio Website screenshot" data-i18n-attr="alt:common.portfolio_website_screenshot" />
         </div>
         <div class="project-content">
-          <div class="project-tag">Web related</div>
+          <div class="project-tag" data-i18n="projects.project_filter.web_related">Web related</div>
           <h3 class="project-title">Portfolio Website</h3>
-          <p class="project-description">The website you are looking at right now — designed and built from scratch with
+          <p class="project-description" data-i18n="projects.page.portfolio_website.desc">The website you are looking at right now — designed and built from scratch with
             plain HTML and CSS.</p>
-          <a href="../pages/projects/portfolio-website.html" class="project-button">Go to Page</a>
+          <a href="../pages/projects/portfolio-website.html" class="project-button" data-i18n="common.go_to_page">Go to Page</a>
         </div>
       </div>
 
       <div class="project-box" data-category="Application">
         <div class="project-thumbnail">
-          <img src="../images/Monolith.avif" alt="Monolith demo thumbnail" />
+          <img src="../images/Monolith.avif" alt="Monolith demo thumbnail" data-i18n-attr="alt:projects.page.monolith.alt" />
         </div>
         <div class="project-content">
-          <div class="project-tag">Application</div>
+          <div class="project-tag" data-i18n="projects.project_filter.application">Application</div>
           <h3 class="project-title">Monolith</h3>
-          <p class="project-description">An open-source AI-assisted 3D map designer in C11 on raylib and R3D, created
+          <p class="project-description" data-i18n="projects.page.monolith.desc">An open-source AI-assisted 3D map designer in C11 on raylib and R3D, created
             by 404alya. I contribute render and performance work.</p>
-          <a href="../pages/projects/monolith.html" class="project-button">Go to Page</a>
+          <a href="../pages/projects/monolith.html" class="project-button" data-i18n="common.go_to_page">Go to Page</a>
         </div>
       </div>
     </div>
   </div>
+
+  <script src="../scripts/i18n/en.js"></script>
+
+  <script src="../scripts/i18n/tr.js"></script>
+
+  <script src="../scripts/i18n.js"></script>
 
   <script src="../scripts/navbar.js"></script>
   <script src="../scripts/projects.js"></script>

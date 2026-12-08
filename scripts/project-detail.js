@@ -32,7 +32,8 @@
         lightbox.className = 'lightbox';
         lightbox.setAttribute('role', 'dialog');
         lightbox.setAttribute('aria-modal', 'true');
-        lightbox.setAttribute('aria-label', 'Media viewer');
+        lightbox.setAttribute('aria-label', i18n.t('lightbox.media_viewer'));
+        lightbox.setAttribute('data-i18n-attr', 'aria-label:lightbox.media_viewer');
 
         var iconClose = '<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M18 6l-12 12"/><path d="M6 6l12 12"/></svg>';
         var iconPrev = '<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M15 6l-6 6l6 6"/></svg>';
@@ -40,7 +41,8 @@
 
         var close = document.createElement('button');
         close.className = 'lightbox-button lightbox-close';
-        close.setAttribute('aria-label', 'Close');
+        close.setAttribute('aria-label', i18n.t('lightbox.close'));
+        close.setAttribute('data-i18n-attr', 'aria-label:lightbox.close');
         close.innerHTML = iconClose;
 
         stage = document.createElement('div');
@@ -48,7 +50,8 @@
 
         var prev = document.createElement('button');
         prev.className = 'lightbox-button lightbox-prev';
-        prev.setAttribute('aria-label', 'Previous');
+        prev.setAttribute('aria-label', i18n.t('lightbox.previous'));
+        prev.setAttribute('data-i18n-attr', 'aria-label:lightbox.previous');
         prev.innerHTML = iconPrev;
 
         mediaBox = document.createElement('div');
@@ -56,7 +59,8 @@
 
         var next = document.createElement('button');
         next.className = 'lightbox-button lightbox-next';
-        next.setAttribute('aria-label', 'Next');
+        next.setAttribute('aria-label', i18n.t('lightbox.next'));
+        next.setAttribute('data-i18n-attr', 'aria-label:lightbox.next');
         next.innerHTML = iconNext;
 
         captionBox = document.createElement('p');

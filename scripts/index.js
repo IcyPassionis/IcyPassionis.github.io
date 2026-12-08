@@ -19,10 +19,10 @@ function getSelectedFilters() {
 function updateFilterButtonLabel() {
     const selected = getSelectedFilters();
     if (selected.length === 0) {
-        filterButtonLabel.textContent = 'Filter';
+        filterButtonLabel.textContent = i18n.t('common.filter');
         filterButton.removeAttribute('data-count');
     } else {
-        filterButtonLabel.textContent = `Filter (${selected.length})`;
+        filterButtonLabel.textContent = i18n.t('common.filter_count', { count: selected.length });
         filterButton.setAttribute('data-count', selected.length);
     }
 }
@@ -54,7 +54,8 @@ function updateEmptyState(visibleCount) {
         if (!emptyState) {
             emptyState = document.createElement('div');
             emptyState.className = 'skill_grid-empty';
-            emptyState.textContent = 'No skills match the selected filters.';
+            emptyState.setAttribute('data-i18n', 'index.skills.empty');
+            emptyState.textContent = i18n.t('index.skills.empty');
             document.querySelector('.skill_grid-box').appendChild(emptyState);
         }
         emptyState.style.display = '';
@@ -110,3 +111,5 @@ function loadMusicTitles() {
 }
 
 loadMusicTitles();
+
+document.addEventListener('i18n:change', updateFilterButtonLabel);

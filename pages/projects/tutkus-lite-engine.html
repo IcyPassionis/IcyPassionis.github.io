@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
   <meta charset="UTF-8">
@@ -21,13 +21,13 @@
       <a class="navbar-button navbar-button-text navbar-text-important" href="../../index.html">Portfolyocuk</a>
       <div id="navbar_right">
         <div id="navbar_menu">
-          <a class="navbar-button navbar-button-text" href="../../pages/project.html"> Projects </a>
-          <a class="navbar-button navbar-button-text" href="../../pages/model.html"> Models </a>
-          <a class="navbar-button navbar-button-text" href="../../pages/music.html"> Music </a>
+          <a class="navbar-button navbar-button-text" href="../../pages/project.html" data-i18n="nav.projects"> Projects </a>
+          <a class="navbar-button navbar-button-text" href="../../pages/model.html" data-i18n="nav.models"> Models </a>
+          <a class="navbar-button navbar-button-text" href="../../pages/music.html" data-i18n="nav.music"> Music </a>
         </div>
         <div class="navbar-language">
           <button class="navbar-button navbar-button-text navbar-language-button" id="navbar_language-button"
-            aria-label="Select language">
+            aria-label="Select language" data-i18n-attr="aria-label:nav.select_language">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path stroke="none" d="M0 0h24v24H0z" fill="none" />
@@ -54,7 +54,7 @@
             </button>
           </div>
         </div>
-        <button id="navbar_mobile-menu" class="navbar-mobile-menu-button" aria-label="Toggle menu">
+        <button id="navbar_mobile-menu" class="navbar-mobile-menu-button" aria-label="Toggle menu" data-i18n-attr="aria-label:nav.toggle_menu">
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path stroke="none" d="M0 0h24v24H0z" fill="none" />
@@ -63,9 +63,9 @@
           </svg>
         </button>
         <div id="navbar_mobile-dropdown" class="navbar-mobile-dropdown">
-          <a class="navbar-button navbar-button-text" href="../../pages/project.html"> Projects </a>
-          <a class="navbar-button navbar-button-text" href="../../pages/model.html"> Models </a>
-          <a class="navbar-button navbar-button-text" href="../../pages/music.html"> Music </a>
+          <a class="navbar-button navbar-button-text" href="../../pages/project.html" data-i18n="nav.projects"> Projects </a>
+          <a class="navbar-button navbar-button-text" href="../../pages/model.html" data-i18n="nav.models"> Models </a>
+          <a class="navbar-button navbar-button-text" href="../../pages/music.html" data-i18n="nav.music"> Music </a>
         </div>
       </div>
     </div>
@@ -73,36 +73,36 @@
 
   <div id="project-detail" class="margin-main">
     <h1 class="text-align-center h1-shadow margin-bottom-medium margin-top-large">Tutku's Lite Game Engine</h1>
-    <div class="text-align-center text-medium text-regular-shadow text-medium-weight margin-bottom-small">
+    <div class="text-align-center text-medium text-regular-shadow text-medium-weight margin-bottom-small" data-i18n="tutkus_lite_engine.hero.low_poly_tycoon_game">
       Low poly tycoon game engine
     </div>
 
     <div class="detail-badges margin-bottom-large">
       <span class="detail-badge">C/C++</span>
       <span class="detail-badge">raylib</span>
-      <span class="detail-badge">In development</span>
+      <span class="detail-badge" data-i18n="tutkus_lite_engine.hero.in_development">In development</span>
     </div>
 
     <div class="detail-hero-zone margin-bottom-medium">
       <div class="detail-hero">
-        <img src="../../images/TutkusLiteEngine.avif" alt="Tutku's Lite Game Engine Screenshot" />
+        <img src="../../images/TutkusLiteEngine.avif" alt="Tutku's Lite Game Engine Screenshot" data-i18n-attr="alt:common.tutku_s_lite_game_engine_screenshot" />
       </div>
     </div>
 
     <div class="detail-panel">
       <section class="detail-section">
-        <h2 class="detail-heading">About</h2>
-        <p class="detail-text-secondary">
+        <h2 class="detail-heading" data-i18n="common.about">About</h2>
+        <p class="detail-text-secondary" data-i18n="tutkus_lite_engine.about.text">
           Tutku's Lite Game Engine is a game engine focused on low poly graphics and tycoon games,
           developed on the raylib library.
         </p>
       </section>
       <section class="detail-section">
-        <h2 class="detail-heading">Details</h2>
+        <h2 class="detail-heading" data-i18n="common.details">Details</h2>
         <ul class="detail-list">
-          <li><strong>Stack:</strong> C/C++, raylib</li>
-          <li><strong>Focus:</strong> Low poly rendering, tycoon game systems</li>
-          <li><strong>Status:</strong> In development</li>
+          <li><strong data-i18n="common.stack">Stack:</strong> C/C++, raylib</li>
+          <li><strong data-i18n="tutkus_lite_engine.details.focus_label">Focus:</strong> <span data-i18n="tutkus_lite_engine.details.focus">Low poly rendering, tycoon game systems</span></li>
+          <li><strong data-i18n="common.status">Status:</strong> <span data-i18n="tutkus_lite_engine.hero.in_development">In development</span></li>
         </ul>
       </section>
     </div>
@@ -117,6 +117,12 @@
       </svg>
     </a>
   </div>
+
+  <script src="../../scripts/i18n/en.js"></script>
+
+  <script src="../../scripts/i18n/tr.js"></script>
+
+  <script src="../../scripts/i18n.js"></script>
 
   <script src="../../scripts/navbar.js"></script>
   <script src="../../scripts/stars.js"></script>

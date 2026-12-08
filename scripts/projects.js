@@ -13,17 +13,17 @@ function toggleProjectFilterDropdown() {
 
 function getSelectedProjectFilters() {
     return Array.from(document.querySelectorAll('.project_filter-tag.active')).map(tag => {
-        return tag.querySelector('span:last-child').textContent.trim();
+        return tag.dataset.filter;
     });
 }
 
 function updateProjectFilterButtonLabel() {
     const selected = getSelectedProjectFilters();
     if (selected.length === 0) {
-        projectFilterButtonLabel.textContent = 'Filter';
+        projectFilterButtonLabel.textContent = i18n.t('common.filter');
         projectFilterButton.removeAttribute('data-count');
     } else {
-        projectFilterButtonLabel.textContent = `Filter (${selected.length})`;
+        projectFilterButtonLabel.textContent = i18n.t('common.filter_count', { count: selected.length });
         projectFilterButton.setAttribute('data-count', selected.length);
     }
 }
@@ -55,7 +55,8 @@ function updateProjectEmptyState(visibleCount) {
         if (!emptyState) {
             emptyState = document.createElement('div');
             emptyState.className = 'project_grid-empty';
-            emptyState.textContent = 'No projects match the selected filters.';
+            emptyState.setAttribute('data-i18n', 'projects.empty');
+            emptyState.textContent = i18n.t('projects.empty');
             document.querySelector('.project_grid-box').appendChild(emptyState);
         }
         emptyState.style.display = '';
@@ -84,3 +85,5 @@ document.addEventListener('click', function(event) {
         projectFilterDropdownWrapper.classList.remove('open');
     }
 });
+
+document.addEventListener('i18n:change', updateProjectFilterButtonLabel);

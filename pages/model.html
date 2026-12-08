@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
   <meta charset="UTF-8">
-  <title>Models</title>
+  <title data-i18n="common.models">Models</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
@@ -22,13 +22,13 @@
       <a class="navbar-button navbar-button-text navbar-text-important" href="../index.html">Portfolyocuk</a>
       <div id="navbar_right">
         <div id="navbar_menu">
-          <a class="navbar-button navbar-button-text" href="../pages/project.html"> Projects </a>
-          <a class="navbar-button navbar-button-text" href="../pages/model.html"> Models </a>
-          <a class="navbar-button navbar-button-text" href="../pages/music.html"> Music </a>
+          <a class="navbar-button navbar-button-text" href="../pages/project.html" data-i18n="nav.projects"> Projects </a>
+          <a class="navbar-button navbar-button-text" href="../pages/model.html" data-i18n="nav.models"> Models </a>
+          <a class="navbar-button navbar-button-text" href="../pages/music.html" data-i18n="nav.music"> Music </a>
         </div>
         <div class="navbar-language">
           <button class="navbar-button navbar-button-text navbar-language-button" id="navbar_language-button"
-            aria-label="Select language">
+            aria-label="Select language" data-i18n-attr="aria-label:nav.select_language">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path stroke="none" d="M0 0h24v24H0z" fill="none" />
@@ -55,7 +55,7 @@
             </button>
           </div>
         </div>
-  <button id="navbar_mobile-menu" class="navbar-mobile-menu-button" aria-label="Toggle menu">
+  <button id="navbar_mobile-menu" class="navbar-mobile-menu-button" aria-label="Toggle menu" data-i18n-attr="aria-label:nav.toggle_menu">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
       stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
       <path stroke="none" d="M0 0h24v24H0z" fill="none" />
@@ -64,24 +64,24 @@
     </svg>
   </button>
   <div id="navbar_mobile-dropdown" class="navbar-mobile-dropdown">
-    <a class="navbar-button navbar-button-text" href="../pages/project.html"> Projects </a>
-    <a class="navbar-button navbar-button-text" href="../pages/model.html"> Models </a>
-    <a class="navbar-button navbar-button-text" href="../pages/music.html"> Music </a>
+    <a class="navbar-button navbar-button-text" href="../pages/project.html" data-i18n="nav.projects"> Projects </a>
+    <a class="navbar-button navbar-button-text" href="../pages/model.html" data-i18n="nav.models"> Models </a>
+    <a class="navbar-button navbar-button-text" href="../pages/music.html" data-i18n="nav.music"> Music </a>
   </div>
       </div>
     </div>
   </div>
 
   <div id="models-page" class="margin-main">
-    <h2 class="text-align-center h2-shadow margin-bottom-medium margin-top-large">Models</h2>
+    <h2 class="text-align-center h2-shadow margin-bottom-medium margin-top-large" data-i18n="common.models">Models</h2>
     <div class="text-align-center project-text-primary text-high-weight text-regular-shadow margin-bottom-large">
-      <span id="model-count">8</span> models
+      <span id="model-count">8</span> <span data-i18n="models.count_suffix">models</span>
     </div>
 
     <div class="project_grid-box">
       <div class="project-box">
         <div class="project-thumbnail">
-          <img src="../images/Tree.avif" alt="Palm Tree Model" />
+          <img src="../images/Tree.avif" alt="Palm Tree Model" data-i18n-attr="alt:common.palm_tree_model" />
         </div>
         <div class="project-content">
           <h3 class="project-title">Palm Tree</h3>
@@ -98,7 +98,7 @@
 
       <div class="project-box">
         <div class="project-thumbnail">
-          <img src="../images/Street Light.avif" alt="Street Light Model" />
+          <img src="../images/Street Light.avif" alt="Street Light Model" data-i18n-attr="alt:common.street_light_model" />
         </div>
         <div class="project-content">
           <h3 class="project-title">Street Light</h3>
@@ -115,7 +115,7 @@
 
       <div class="project-box">
         <div class="project-thumbnail">
-          <img src="../images/Tofas.avif" alt="Low Poly Tofas Model" />
+          <img src="../images/Tofas.avif" alt="Low Poly Tofas Model" data-i18n-attr="alt:models.page.low_poly_tofas.alt" />
         </div>
         <div class="project-content">
           <h3 class="project-title">Low Poly Tofas</h3>
@@ -131,7 +131,7 @@
       </div>
       <div class="project-box">
         <div class="project-thumbnail">
-          <img src="../images/Bench.avif" alt="Low Poly Bench Model" />
+          <img src="../images/Bench.avif" alt="Low Poly Bench Model" data-i18n-attr="alt:models.page.bench.alt" />
         </div>
         <div class="project-content">
           <h3 class="project-title">Bench</h3>
@@ -152,7 +152,7 @@
       </div>
       <div class="project-box">
         <div class="project-thumbnail">
-          <img src="../images/island/CoconutPalm_game_01_coast.avif" alt="Coconut palm on the coast" />
+          <img src="../images/island/CoconutPalm_game_01_coast.avif" alt="Coconut palm on the coast" data-i18n-attr="alt:models.page.coconut_palm.alt" />
         </div>
         <div class="project-content">
           <h3 class="project-title">Coconut Palm</h3>
@@ -175,7 +175,7 @@
       </div>
       <div class="project-box">
         <div class="project-thumbnail">
-          <img src="../images/island/CoconutPalm_game_03_grove.avif" alt="Coconut palm grove" />
+          <img src="../images/island/CoconutPalm_game_03_grove.avif" alt="Coconut palm grove" data-i18n-attr="alt:models.page.coconut_palm_grove.alt" />
         </div>
         <div class="project-content">
           <h3 class="project-title">Coconut Palm Grove</h3>
@@ -198,7 +198,7 @@
       </div>
       <div class="project-box">
         <div class="project-thumbnail">
-          <img src="../images/island/rock_family_row.avif" alt="Low poly rock set" />
+          <img src="../images/island/rock_family_row.avif" alt="Low poly rock set" data-i18n-attr="alt:models.page.rock_family.alt" />
         </div>
         <div class="project-content">
           <h3 class="project-title">Rock Family</h3>
@@ -221,7 +221,7 @@
       </div>
       <div class="project-box">
         <div class="project-thumbnail">
-          <img src="../images/island/island-model-test-01.avif" alt="Low poly island scene" />
+          <img src="../images/island/island-model-test-01.avif" alt="Low poly island scene" data-i18n-attr="alt:models.page.island_scene.alt" />
         </div>
         <div class="project-content">
           <h3 class="project-title">Island Scene</h3>
@@ -244,6 +244,12 @@
       </div>
     </div>
   </div>
+
+  <script src="../scripts/i18n/en.js"></script>
+
+  <script src="../scripts/i18n/tr.js"></script>
+
+  <script src="../scripts/i18n.js"></script>
 
   <script src="../scripts/navbar.js"></script>
   <script src="../scripts/stars.js"></script>

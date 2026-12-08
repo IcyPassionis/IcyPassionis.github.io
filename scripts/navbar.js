@@ -17,7 +17,6 @@ if (mobileMenuButton && mobileDropdown) {
 const languageWrapper = document.querySelector('.navbar-language');
 const languageButton = document.getElementById('navbar_language-button');
 const languageDropdown = document.getElementById('navbar_language-dropdown');
-const languageCurrent = document.getElementById('navbar_language-current');
 const languageOptions = document.querySelectorAll('.navbar-language-option');
 
 if (languageButton && languageDropdown) {
@@ -34,9 +33,7 @@ if (languageButton && languageDropdown) {
 
     languageOptions.forEach(option => {
         option.addEventListener('click', function() {
-            languageOptions.forEach(opt => opt.classList.remove('active'));
-            this.classList.add('active');
-            languageCurrent.textContent = this.dataset.language.toUpperCase();
+            i18n.setLang(this.dataset.language);
             languageWrapper.classList.remove('open');
         });
     });

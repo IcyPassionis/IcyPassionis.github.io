@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
   <meta charset="UTF-8">
@@ -21,13 +21,13 @@
       <a class="navbar-button navbar-button-text navbar-text-important" href="../../index.html">Portfolyocuk</a>
       <div id="navbar_right">
         <div id="navbar_menu">
-          <a class="navbar-button navbar-button-text" href="../../pages/project.html"> Projects </a>
-          <a class="navbar-button navbar-button-text" href="../../pages/model.html"> Models </a>
-          <a class="navbar-button navbar-button-text" href="../../pages/music.html"> Music </a>
+          <a class="navbar-button navbar-button-text" href="../../pages/project.html" data-i18n="nav.projects"> Projects </a>
+          <a class="navbar-button navbar-button-text" href="../../pages/model.html" data-i18n="nav.models"> Models </a>
+          <a class="navbar-button navbar-button-text" href="../../pages/music.html" data-i18n="nav.music"> Music </a>
         </div>
         <div class="navbar-language">
           <button class="navbar-button navbar-button-text navbar-language-button" id="navbar_language-button"
-            aria-label="Select language">
+            aria-label="Select language" data-i18n-attr="aria-label:nav.select_language">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path stroke="none" d="M0 0h24v24H0z" fill="none" />
@@ -54,7 +54,7 @@
             </button>
           </div>
         </div>
-        <button id="navbar_mobile-menu" class="navbar-mobile-menu-button" aria-label="Toggle menu">
+        <button id="navbar_mobile-menu" class="navbar-mobile-menu-button" aria-label="Toggle menu" data-i18n-attr="aria-label:nav.toggle_menu">
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path stroke="none" d="M0 0h24v24H0z" fill="none" />
@@ -63,9 +63,9 @@
           </svg>
         </button>
         <div id="navbar_mobile-dropdown" class="navbar-mobile-dropdown">
-          <a class="navbar-button navbar-button-text" href="../../pages/project.html"> Projects </a>
-          <a class="navbar-button navbar-button-text" href="../../pages/model.html"> Models </a>
-          <a class="navbar-button navbar-button-text" href="../../pages/music.html"> Music </a>
+          <a class="navbar-button navbar-button-text" href="../../pages/project.html" data-i18n="nav.projects"> Projects </a>
+          <a class="navbar-button navbar-button-text" href="../../pages/model.html" data-i18n="nav.models"> Models </a>
+          <a class="navbar-button navbar-button-text" href="../../pages/music.html" data-i18n="nav.music"> Music </a>
         </div>
       </div>
     </div>
@@ -73,7 +73,7 @@
 
   <div id="project-detail" class="margin-main">
     <h1 class="text-align-center h1-shadow margin-bottom-medium margin-top-large">Monolith</h1>
-    <div class="text-align-center text-medium text-regular-shadow text-medium-weight margin-bottom-small">
+    <div class="text-align-center text-medium text-regular-shadow text-medium-weight margin-bottom-small" data-i18n="monolith.hero.ai_assisted_3d_map">
       AI-assisted 3D map designer by 404alya
     </div>
 
@@ -81,23 +81,23 @@
       <span class="detail-badge">C11</span>
       <span class="detail-badge">raylib</span>
       <span class="detail-badge">R3D</span>
-      <span class="detail-badge">Open source</span>
-      <span class="detail-badge">Contributor</span>
+      <span class="detail-badge" data-i18n="monolith.hero.open_source">Open source</span>
+      <span class="detail-badge" data-i18n="monolith.hero.contributor">Contributor</span>
     </div>
 
     <div class="detail-hero-zone margin-bottom-medium">
       <div class="detail-hero">
         <a href="https://assets.notfound404.dev/2026-11-14%2015-31-33-clean-intro.mp4" target="_blank"
-          rel="noopener noreferrer" aria-label="Watch the Monolith demo video" style="display:block">
-          <img src="../../images/Monolith.avif" alt="Monolith demo video thumbnail" />
+          rel="noopener noreferrer" aria-label="Watch the Monolith demo video" style="display:block" data-i18n-attr="aria-label:monolith.hero.aria_watch_the_monolith">
+          <img src="../../images/Monolith.avif" alt="Monolith demo video thumbnail" data-i18n-attr="alt:monolith.hero.alt" />
         </a>
       </div>
     </div>
 
     <div class="detail-panel">
       <section class="detail-section">
-        <h2 class="detail-heading">About</h2>
-        <p class="detail-text-secondary">
+        <h2 class="detail-heading" data-i18n="common.about">About</h2>
+        <p class="detail-text-secondary" data-i18n="monolith.about.text">
           Monolith is an open-source map designer for 3D levels, written in plain C11 on raylib 5.5 and R3D 0.10
           (deferred PBR with shadows, ambient occlusion, fog, bloom and a procedural sky). You fly through a level, aim
           at a spot or drag a rectangle over objects and type what should change, for example "make this wall twice as
@@ -106,50 +106,50 @@
         </p>
       </section>
       <section class="detail-section">
-        <h2 class="detail-heading">Whose project this is</h2>
+        <h2 class="detail-heading" data-i18n="monolith.whose_project_this_is.heading">Whose project this is</h2>
         <p class="detail-text-secondary">
-          Monolith is created and maintained by <a href="https://github.com/404alya" class="detail-link" target="_blank"
-            rel="noopener noreferrer">404alya</a>. It is not my project: I am a contributor. I have 25 of its 176 commits
+          <span data-i18n="monolith.whose_project_this_is.before_link">Monolith is created and maintained by</span> <a href="https://github.com/404alya" class="detail-link" target="_blank"
+            rel="noopener noreferrer">404alya</a><span data-i18n="monolith.whose_project_this_is.after_link">. It is not my project: I am a contributor. I have 25 of its 176 commits
           (October to November 2026), and my work is mostly on the rendering and performance side. The repository is MIT
-          licensed.
+          licensed.</span>
         </p>
       </section>
       <section class="detail-section">
-        <h2 class="detail-heading">What I worked on</h2>
+        <h2 class="detail-heading" data-i18n="monolith.what_i_worked_on.heading">What I worked on</h2>
         <div class="detail-highlights">
           <div class="detail-highlight">
-            <h3 class="detail-highlight-title">Lighting and shadow passes</h3>
-            <p class="detail-highlight-text">R3D patches 21 to 34: omni shadow cubes that grow by a layer and come in
+            <h3 class="detail-highlight-title" data-i18n="monolith.what_i_worked_on.lighting_and_shadow_passes.title">Lighting and shadow passes</h3>
+            <p class="detail-highlight-text" data-i18n="monolith.what_i_worked_on.lighting_and_shadow_passes.text">R3D patches 21 to 34: omni shadow cubes that grow by a layer and come in
               four sizes, culling and stencil-masking of clip-boxed lights, spot cone discard, and a lights pass that
               skips unlit pixels.</p>
           </div>
           <div class="detail-highlight">
-            <h3 class="detail-highlight-title">Frame-time cuts</h3>
-            <p class="detail-highlight-text">Fused fog compose, sun and compose folded into the ambient pass,
+            <h3 class="detail-highlight-title" data-i18n="monolith.what_i_worked_on.frame_time_cuts.title">Frame-time cuts</h3>
+            <p class="detail-highlight-text" data-i18n="monolith.what_i_worked_on.frame_time_cuts.text">Fused fog compose, sun and compose folded into the ambient pass,
               per-material depth pre-pass opt-out, no blending for sky and IBL cubemaps. Commit messages record up to
               10 ms saved per frame on one test machine.</p>
           </div>
           <div class="detail-highlight">
-            <h3 class="detail-highlight-title">Quality presets and AO</h3>
-            <p class="detail-highlight-text">Shadow map presets (low uses 2048 shadows, presets render at full
+            <h3 class="detail-highlight-title" data-i18n="monolith.what_i_worked_on.quality_presets_and_ao.title">Quality presets and AO</h3>
+            <p class="detail-highlight-text" data-i18n="monolith.what_i_worked_on.quality_presets_and_ao.text">Shadow map presets (low uses 2048 shadows, presets render at full
               resolution, low turns SSR off) and SSAO / SSIL that read their far taps from the depth pyramid.</p>
           </div>
           <div class="detail-highlight">
-            <h3 class="detail-highlight-title">Culling, colliders and benchmarks</h3>
-            <p class="detail-highlight-text">Box culling with clusters per map cell, a collider BVH for raycasts and
+            <h3 class="detail-highlight-title" data-i18n="monolith.what_i_worked_on.culling_colliders_and_benchmarks.title">Culling, colliders and benchmarks</h3>
+            <p class="detail-highlight-text" data-i18n="monolith.what_i_worked_on.culling_colliders_and_benchmarks.text">Box culling with clusters per map cell, a collider BVH for raycasts and
               collisions, a draw distance for small objects, a --tri-report option and --bench-views to benchmark a
               subset of viewpoints.</p>
           </div>
         </div>
       </section>
       <section class="detail-section">
-        <h2 class="detail-heading">Details</h2>
+        <h2 class="detail-heading" data-i18n="common.details">Details</h2>
         <ul class="detail-list">
-          <li><strong>Stack:</strong> C11, raylib 5.5, R3D 0.10, OpenGL 3.3</li>
-          <li><strong>Platform:</strong> Linux with i3wm for the editor; exported maps and view-only builds also run on
-            other systems</li>
-          <li><strong>Status:</strong> Active development</li>
-          <li><strong>My role:</strong> Contributor (render and performance work)</li>
+          <li><strong data-i18n="common.stack">Stack:</strong> C11, raylib 5.5, R3D 0.10, OpenGL 3.3</li>
+          <li><strong data-i18n="common.platform">Platform:</strong> <span data-i18n="monolith.details.platform">Linux with i3wm for the editor; exported maps and view-only builds also run on
+            other systems</span></li>
+          <li><strong data-i18n="common.status">Status:</strong> <span data-i18n="monolith.details.status">Active development</span></li>
+          <li><strong data-i18n="monolith.details.my_role_label">My role:</strong> <span data-i18n="monolith.details.my_role">Contributor (render and performance work)</span></li>
         </ul>
       </section>
     </div>
@@ -164,6 +164,12 @@
       </svg>
     </a>
   </div>
+
+  <script src="../../scripts/i18n/en.js"></script>
+
+  <script src="../../scripts/i18n/tr.js"></script>
+
+  <script src="../../scripts/i18n.js"></script>
 
   <script src="../../scripts/navbar.js"></script>
   <script src="../../scripts/stars.js"></script>

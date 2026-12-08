@@ -54,7 +54,7 @@ let currentSort = 'new-old';
 
 function formatDate(iso) {
     const date = new Date(iso);
-    return date.toLocaleDateString('en-GB', { day: '2-digit', month: 'long', year: 'numeric' });
+    return date.toLocaleDateString(i18n.locale(), { day: '2-digit', month: 'long', year: 'numeric' });
 }
 
 function sortTracks(tracks) {
@@ -78,7 +78,7 @@ function createTrackCard(track, index) {
     thumbnail.className = 'music-thumbnail';
     const img = document.createElement('img');
     img.src = `https://img.youtube.com/vi/${track.youtubeId}/maxresdefault.jpg`;
-    img.alt = `${track.title} Thumbnail`;
+    img.alt = i18n.t('music.thumbnail_alt', { title: track.title });
     thumbnail.appendChild(img);
 
     const content = document.createElement('div');
@@ -90,7 +90,7 @@ function createTrackCard(track, index) {
 
     const date = document.createElement('div');
     date.className = 'music-upload-date';
-    date.textContent = `Uploaded: ${formatDate(track.uploadDate)}`;
+    date.textContent = i18n.t('music.uploaded', { date: formatDate(track.uploadDate) });
 
     const platforms = document.createElement('div');
     platforms.className = 'music-platforms';
@@ -100,7 +100,7 @@ function createTrackCard(track, index) {
     ytLink.target = '_blank';
     ytLink.rel = 'noopener noreferrer';
     ytLink.className = 'music-platform-button music-platform-youtube';
-    ytLink.setAttribute('aria-label', `${track.title} on YouTube`);
+    ytLink.setAttribute('aria-label', i18n.t('music.on_youtube', { title: track.title }));
     ytLink.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M18 3a5 5 0 0 1 5 5v8a5 5 0 0 1 -5 5h-12a5 5 0 0 1 -5 -5v-8a5 5 0 0 1 5 -5zm-9 6v6a1 1 0 0 0 1.514 .857l5 -3a1 1 0 0 0 0 -1.714l-5 -3a1 1 0 0 0 -1.514 .857z"/></svg>';
 
     const scLink = document.createElement('a');
@@ -108,7 +108,7 @@ function createTrackCard(track, index) {
     scLink.target = '_blank';
     scLink.rel = 'noopener noreferrer';
     scLink.className = 'music-platform-button music-platform-soundcloud';
-    scLink.setAttribute('aria-label', `${track.title} on SoundCloud`);
+    scLink.setAttribute('aria-label', i18n.t('music.on_soundcloud', { title: track.title }));
     scLink.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 11h1c1.38 0 3 1.274 3 3c0 1.657 -1.5 3 -3 3l-6 0v-10c3 0 4.5 1.5 5 4"/><path d="M9 8l0 9"/><path d="M6 17l0 -7"/><path d="M3 16l0 -2"/></svg>';
 
     platforms.appendChild(ytLink);
@@ -160,3 +160,10 @@ document.addEventListener('click', function(event) {
 });
 
 renderMusic();
+
+// Language switch: tracks are built from JS, so redraw them and refresh the sort label.
+document.addEventListener('i18n:change', function () {
+    const activeTag = document.querySelector('.music_sort-tag.active span:last-child');
+    if (activeTag) updateSortLabel(activeTag.textContent.trim());
+    renderMusic();
+});
