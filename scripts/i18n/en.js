@@ -14,6 +14,7 @@ window.I18N.en = {
     "common.filter_by_category": "Filter by category",
     "common.clear_all": "Clear all",
     "common.projects": "Projects",
+    "common.all_projects": "All projects",
     "common.med_tracker_screenshot": "Med-Tracker Screenshot",
     "common.a_medication_tracking_application_built_with_rust": "A medication tracking application built with Rust and Iced.",
     "common.go_to_page": "Go to Page",

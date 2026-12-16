@@ -14,6 +14,7 @@ window.I18N.tr = {
     "common.filter_by_category": "Kategoriye göre filtrele",
     "common.clear_all": "Temizle",
     "common.projects": "Projeler",
+    "common.all_projects": "Tüm projeler",
     "common.med_tracker_screenshot": "Med-Tracker ekran görüntüsü",
     "common.a_medication_tracking_application_built_with_rust": "Rust ve Iced ile yapılmış bir ilaç takip uygulaması.",
     "common.go_to_page": "Sayfaya git",

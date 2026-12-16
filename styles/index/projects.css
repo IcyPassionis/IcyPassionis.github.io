@@ -83,6 +83,18 @@
     margin-top: auto;
 }
 
+.projects-all {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.projects-all .project-button {
+    box-sizing: border-box;
+    min-width: 14rem;
+    max-width: 100%;
+}
+
 .project-button:hover {
     background-color: rgba(255, 255, 255, 0.22);
     border-color: rgba(214, 199, 249, 0.5);
