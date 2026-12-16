@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Tribeward</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="../../main.css" />
+  <link rel="stylesheet" href="../../styles/navbar.css" />
+  <link rel="stylesheet" href="../../styles/variables.css" />
+  <link rel="stylesheet" href="../../styles/pages/project-detail.css" />
+</head>
+
+<body class="project-page" style="--accent-h: 185">
+  <div class="starfield"></div>
+  <div id="navbar-sticky">
+    <div id="navbar" class="navbar-border">
+      <a class="navbar-button navbar-button-text navbar-text-important" href="../../index.html">Portfolyocuk</a>
+      <div id="navbar_right">
+        <div id="navbar_menu">
+          <a class="navbar-button navbar-button-text" href="../../pages/project.html" data-i18n="nav.projects"> Projects </a>
+          <a class="navbar-button navbar-button-text" href="../../pages/model.html" data-i18n="nav.models"> Models </a>
+          <a class="navbar-button navbar-button-text" href="../../pages/music.html" data-i18n="nav.music"> Music </a>
+        </div>
+        <div class="navbar-language">
+          <button class="navbar-button navbar-button-text navbar-language-button" id="navbar_language-button"
+            aria-label="Select language" data-i18n-attr="aria-label:nav.select_language">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+              <path d="M3.6 9h16.8" />
+              <path d="M3.6 15h16.8" />
+              <path d="M11.5 3a17 17 0 0 0 0 18" />
+              <path d="M12.5 3a17 17 0 0 1 0 18" />
+            </svg>
+            <span id="navbar_language-current">EN</span>
+            <svg class="navbar-language-chevron" width="12" height="8" viewBox="0 0 12 8" fill="none">
+              <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div id="navbar_language-dropdown" class="navbar-language-dropdown">
+            <button class="navbar-language-option active" data-language="en">
+              <span class="navbar-language-code">EN</span>
+              <span>English</span>
+            </button>
+            <button class="navbar-language-option" data-language="tr">
+              <span class="navbar-language-code">TR</span>
+              <span>Türkçe</span>
+            </button>
+          </div>
+        </div>
+        <button id="navbar_mobile-menu" class="navbar-mobile-menu-button" aria-label="Toggle menu" data-i18n-attr="aria-label:nav.toggle_menu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M4 8l16 0" />
+            <path d="M4 16l16 0" />
+          </svg>
+        </button>
+        <div id="navbar_mobile-dropdown" class="navbar-mobile-dropdown">
+          <a class="navbar-button navbar-button-text" href="../../pages/project.html" data-i18n="nav.projects"> Projects </a>
+          <a class="navbar-button navbar-button-text" href="../../pages/model.html" data-i18n="nav.models"> Models </a>
+          <a class="navbar-button navbar-button-text" href="../../pages/music.html" data-i18n="nav.music"> Music </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="project-detail" class="margin-main">
+    <h1 class="text-align-center h1-shadow margin-bottom-medium margin-top-large">Tribeward</h1>
+    <div class="text-align-center text-medium text-regular-shadow text-medium-weight margin-bottom-small" data-i18n="tribeward.hero.subtitle">
+      Low-poly island game in development, made in Godot (C#)
+    </div>
+
+    <div class="detail-badges margin-bottom-large">
+      <span class="detail-badge">Godot 4.7</span>
+      <span class="detail-badge">C#</span>
+      <span class="detail-badge">PC + Android</span>
+      <span class="detail-badge" data-i18n="tribeward.hero.in_development">In development</span>
+    </div>
+
+    <div class="detail-hero-zone margin-bottom-medium">
+      <div class="detail-hero">
+        <img src="../../images/Tribeward.avif" alt="Tribeward cover art" class="cover-art" data-i18n-attr="alt:common.tribeward_cover_art" />
+      </div>
+    </div>
+
+    <div class="detail-panel">
+      <section class="detail-section">
+        <h2 class="detail-heading" data-i18n="common.about">About</h2>
+        <p class="detail-text-secondary" data-i18n="tribeward.about.text">
+          Tribeward is an island game in development, made in Godot. The plan is that you live on an island, grow a tribe, progress and colonize other islands, inspired by My Tribe. It is still early: there is no download yet, and nothing is released on PC or Android.
+        </p>
+      </section>
+      <section class="detail-section">
+        <h2 class="detail-heading" data-i18n="common.highlights">Highlights</h2>
+        <div class="detail-highlights">
+          <div class="detail-highlight">
+            <h3 class="detail-highlight-title" data-i18n="tribeward.highlights.island.title">Procedural island</h3>
+            <p class="detail-highlight-text" data-i18n="tribeward.highlights.island.text">A procedurally generated island with hills, beaches, forest and palm groves, and a sea with shore foam.</p>
+          </div>
+          <div class="detail-highlight">
+            <h3 class="detail-highlight-title" data-i18n="tribeward.highlights.day_night.title">Day and night</h3>
+            <p class="detail-highlight-text" data-i18n="tribeward.highlights.day_night.text">A day and night cycle, with a sun, a moon and drifting clouds.</p>
+          </div>
+          <div class="detail-highlight">
+            <h3 class="detail-highlight-title" data-i18n="tribeward.highlights.weather.title">Weather</h3>
+            <p class="detail-highlight-text" data-i18n="tribeward.highlights.weather.text">Five kinds of weather, from clear to storm, with rain, lightning and thunder. Weather is switched by hand for now.</p>
+          </div>
+          <div class="detail-highlight">
+            <h3 class="detail-highlight-title" data-i18n="tribeward.highlights.sound.title">Island sound</h3>
+            <p class="detail-highlight-text" data-i18n="tribeward.highlights.sound.text">Surf at the shore, leaves in the forest, wind and rain.</p>
+          </div>
+          <div class="detail-highlight">
+            <h3 class="detail-highlight-title" data-i18n="tribeward.highlights.build_mode.title">Build mode</h3>
+            <p class="detail-highlight-text" data-i18n="tribeward.highlights.build_mode.text">Place a wooden hut or house on a grid, with a green or red preview.</p>
+          </div>
+          <div class="detail-highlight">
+            <h3 class="detail-highlight-title" data-i18n="tribeward.highlights.inspect.title">Inspect</h3>
+            <p class="detail-highlight-text" data-i18n="tribeward.highlights.inspect.text">Click a palm or a rock to see what it gives, in a wooden info panel.</p>
+          </div>
+          <div class="detail-highlight">
+            <h3 class="detail-highlight-title" data-i18n="tribeward.highlights.time_camera.title">Time and camera</h3>
+            <p class="detail-highlight-text" data-i18n="tribeward.highlights.time_camera.text">Pause, 1x and 2x time controls, and a free camera.</p>
+          </div>
+          <div class="detail-highlight">
+            <h3 class="detail-highlight-title" data-i18n="tribeward.highlights.languages.title">Languages</h3>
+            <p class="detail-highlight-text" data-i18n="tribeward.highlights.languages.text">English and Turkish.</p>
+          </div>
+        </div>
+      </section>
+      <section class="detail-section">
+        <h2 class="detail-heading" data-i18n="tribeward.planned.title">Planned</h2>
+        <p class="detail-text-secondary" data-i18n="tribeward.planned.text">
+          Not in the game yet: villagers, gathering, saving, and other islands to explore and settle. The numbers on the resource shelf are placeholders for now.
+        </p>
+      </section>
+      <section class="detail-section">
+        <h2 class="detail-heading" data-i18n="common.gallery">Gallery</h2>
+        <div class="detail-gallery">
+          <button class="gallery-item" data-type="image" data-src="../../images/tribeward/01-island-day-hud.avif"
+            data-caption="Wooden huts on a beach in the morning, with the HUD" data-i18n-attr="data-caption:tribeward.gallery.huts_on_the_beach.caption">
+            <span class="gallery-item-media">
+              <img src="../../images/tribeward/01-island-day-hud.avif" alt="Wooden huts on a beach in the morning, with the HUD" loading="lazy"
+                data-i18n-attr="alt:tribeward.gallery.huts_on_the_beach.caption" />
+            </span>
+            <span class="gallery-item-caption" data-i18n="tribeward.gallery.huts_on_the_beach.caption">Wooden huts on a beach in the morning, with the HUD</span>
+          </button>
+          <button class="gallery-item" data-type="image" data-src="../../images/tribeward/02-palm-selected.avif"
+            data-caption="Selecting a coconut palm opens the info panel" data-i18n-attr="data-caption:tribeward.gallery.palm_selected.caption">
+            <span class="gallery-item-media">
+              <img src="../../images/tribeward/02-palm-selected.avif" alt="Selecting a coconut palm opens the info panel" loading="lazy"
+                data-i18n-attr="alt:tribeward.gallery.palm_selected.caption" />
+            </span>
+            <span class="gallery-item-caption" data-i18n="tribeward.gallery.palm_selected.caption">Selecting a coconut palm opens the info panel</span>
+          </button>
+          <button class="gallery-item" data-type="image" data-src="../../images/tribeward/03-build-menu.avif"
+            data-caption="Build mode: the build menu and a green placement preview" data-i18n-attr="data-caption:tribeward.gallery.build_menu.caption">
+            <span class="gallery-item-media">
+              <img src="../../images/tribeward/03-build-menu.avif" alt="Build mode: the build menu and a green placement preview" loading="lazy"
+                data-i18n-attr="alt:tribeward.gallery.build_menu.caption" />
+            </span>
+            <span class="gallery-item-caption" data-i18n="tribeward.gallery.build_menu.caption">Build mode: the build menu and a green placement preview</span>
+          </button>
+          <button class="gallery-item" data-type="image" data-src="../../images/tribeward/04-storm.avif"
+            data-caption="Stormy weather with rain over the north shore" data-i18n-attr="data-caption:tribeward.gallery.storm.caption">
+            <span class="gallery-item-media">
+              <img src="../../images/tribeward/04-storm.avif" alt="Stormy weather with rain over the north shore" loading="lazy"
+                data-i18n-attr="alt:tribeward.gallery.storm.caption" />
+            </span>
+            <span class="gallery-item-caption" data-i18n="tribeward.gallery.storm.caption">Stormy weather with rain over the north shore</span>
+          </button>
+          <button class="gallery-item" data-type="image" data-src="../../images/tribeward/05-sunset.avif"
+            data-caption="Sunset on the west coast" data-i18n-attr="data-caption:tribeward.gallery.sunset.caption">
+            <span class="gallery-item-media">
+              <img src="../../images/tribeward/05-sunset.avif" alt="Sunset on the west coast" loading="lazy"
+                data-i18n-attr="alt:tribeward.gallery.sunset.caption" />
+            </span>
+            <span class="gallery-item-caption" data-i18n="tribeward.gallery.sunset.caption">Sunset on the west coast</span>
+          </button>
+          <button class="gallery-item" data-type="image" data-src="../../images/tribeward/06-aerial-wide.avif"
+            data-caption="The whole home island from above" data-i18n-attr="data-caption:tribeward.gallery.aerial.caption">
+            <span class="gallery-item-media">
+              <img src="../../images/tribeward/06-aerial-wide.avif" alt="The whole home island from above" loading="lazy"
+                data-i18n-attr="alt:tribeward.gallery.aerial.caption" />
+            </span>
+            <span class="gallery-item-caption" data-i18n="tribeward.gallery.aerial.caption">The whole home island from above</span>
+          </button>
+        </div>
+      </section>
+      <section class="detail-section">
+        <h2 class="detail-heading" data-i18n="common.details">Details</h2>
+        <ul class="detail-list">
+          <li><strong data-i18n="common.stack">Stack:</strong> Godot, C#</li>
+          <li><strong data-i18n="tribeward.details.models_label">Models:</strong> <span data-i18n="tribeward.details.models">Made by me in Blender</span></li>
+          <li><strong data-i18n="common.platform">Platform:</strong> <span data-i18n="tribeward.details.platform">PC and Android (targets)</span></li>
+          <li><strong data-i18n="common.status">Status:</strong> <span data-i18n="tribeward.details.status">In development, nothing released yet</span></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+
+  <div class="floating-buttons">
+    <a href="https://icypassionis.itch.io/tribeward" class="floating-button floating-itch" target="_blank"
+      rel="noopener noreferrer" aria-label="itch.io">
+      <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+        <path
+          d="M3.13 1.338C2.08 1.96.02 4.328 0 4.95v1.03c0 1.303 1.22 2.45 2.325 2.45 1.33 0 2.436-1.102 2.436-2.41 0 1.308 1.07 2.41 2.4 2.41 1.328 0 2.362-1.102 2.362-2.41 0 1.308 1.137 2.41 2.466 2.41h.024c1.33 0 2.466-1.102 2.466-2.41 0 1.308 1.034 2.41 2.363 2.41 1.33 0 2.4-1.102 2.4-2.41 0 1.308 1.106 2.41 2.435 2.41C22.78 8.43 24 7.282 24 5.98V4.95c-.02-.62-2.082-2.99-3.13-3.612-3.253-.114-5.508-.134-8.87-.133-3.362 0-7.945.053-8.87.133zm6.376 6.477a2.74 2.74 0 0 1-.468.602c-.5.49-1.19.795-1.947.795a2.786 2.786 0 0 1-1.95-.795c-.182-.178-.32-.37-.446-.59-.127.222-.303.412-.486.59a2.788 2.788 0 0 1-1.95.795c-.092 0-.187-.025-.264-.052-.107 1.113-.152 2.176-.168 2.95v.005l-.006 1.167c.02 2.334-.23 7.564 1.03 8.85 1.952.454 5.545.662 9.15.663 3.605 0 7.198-.21 9.15-.664 1.26-1.284 1.01-6.514 1.03-8.848l-.006-1.167v-.004c-.016-.775-.06-1.838-.168-2.95-.077.026-.172.052-.263.052a2.788 2.788 0 0 1-1.95-.795c-.184-.178-.36-.368-.486-.59-.127.22-.265.412-.447.59a2.786 2.786 0 0 1-1.95.794c-.76 0-1.446-.303-1.948-.793a2.74 2.74 0 0 1-.468-.602 2.738 2.738 0 0 1-.463.602 2.787 2.787 0 0 1-1.95.794h-.16a2.787 2.787 0 0 1-1.95-.793 2.738 2.738 0 0 1-.464-.602zm-2.004 2.59v.002c.795.002 1.5 0 2.373.953.687-.072 1.406-.108 2.125-.107.72 0 1.438.035 2.125.107.873-.953 1.578-.95 2.372-.953.376 0 1.876 0 2.92 2.934l1.123 4.028c.832 2.995-.266 3.068-1.636 3.07-2.03-.075-3.156-1.55-3.156-3.025-1.124.184-2.436.276-3.748.277-1.312 0-2.624-.093-3.748-.277 0 1.475-1.125 2.95-3.156 3.026-1.37-.004-2.468-.077-1.636-3.072l1.122-4.027c1.045-2.934 2.545-2.934 2.92-2.934zM12 12.714c-.002.002-2.14 1.964-2.523 2.662l1.4-.056v1.22c0 .056.56.033 1.123.007.562.026 1.124.05 1.124-.008v-1.22l1.4.055C14.138 14.677 12 12.713 12 12.713z" />
+      </svg>
+    </a>
+  </div>
+
+  <script src="../../scripts/i18n/en.js"></script>
+
+  <script src="../../scripts/i18n/tr.js"></script>
+
+  <script src="../../scripts/i18n.js"></script>
+
+  <script src="../../scripts/navbar.js"></script>
+  <script src="../../scripts/stars.js"></script>
+  <script src="../../scripts/project-detail.js"></script>
+</body>
+
+</html>
