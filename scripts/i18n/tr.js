@@ -119,7 +119,7 @@ window.I18N.tr = {
     "tribeward.hero.subtitle": "Godot (C#) ile geliştirilen low-poly ada oyunu",
     "tribeward.hero.in_development": "Geliştiriliyor",
     "tribeward.about.text": "Tribeward, Godot ile geliştirdiğim bir ada oyunu. Plan şu: bir adada yaşıyorsun, kabileni büyütüyorsun, ilerliyorsun ve başka adaları yurt ediniyorsun. My Tribe'dan ilham aldım. Daha çok erken bir aşamada: indirilebilir bir sürüm yok, PC'de de Android'de de yayınlanmış bir şey yok.",
-    "tribeward.highlights.island.title": "Rastgele ada",
+    "tribeward.highlights.island.title": "Prosedürel ada (rastgele oluşan adalar)",
     "tribeward.highlights.island.text": "Tepeleri, kumsalları, ormanı ve palmiye korularıyla, kıyıda köpüren bir denizle çevrili, rastgele üretilen bir ada.",
     "tribeward.highlights.day_night.title": "Gündüz ve gece",
     "tribeward.highlights.day_night.text": "Güneşi, ayı ve süzülen bulutlarıyla bir gündüz-gece döngüsü.",
