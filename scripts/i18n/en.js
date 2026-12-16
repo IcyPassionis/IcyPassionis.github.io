@@ -61,8 +61,6 @@ window.I18N.en = {
     "index.skills.iced.desc": "Med-Tracker wroten on Iced.",
     "index.skills.gtk.desc": "Dont used that much.",
     "index.projects.lively.desc": "A work-in-progress text-based life simulator game built in Unity. Currently in active development.",
-    "index.projects.tutku_s_lite_game.alt": "3D Models Thumbnail",
-    "index.projects.tutku_s_lite_game.desc": "A Game engine focus on low poly graphics and tycoon games, developed on raylib library.",
     "index.models.palm_tree.view_on_sketchfab": "View on Sketchfab",
     "index.models.low_poly_tofas.alt": "Low Poly Tofas Car Model",
     "index.music.thumbnail_alt": "Music Thumbnail",

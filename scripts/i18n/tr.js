@@ -61,8 +61,6 @@ window.I18N.tr = {
     "index.skills.iced.desc": "Med-Tracker Iced ile yazıldı.",
     "index.skills.gtk.desc": "Pek kullanmadım.",
     "index.projects.lively.desc": "Unity ile yapılan, metin tabanlı bir yaşam simülasyonu oyunu. Üzerinde çalışmaya devam ediyorum, şu an aktif geliştirme aşamasında.",
-    "index.projects.tutku_s_lite_game.alt": "3D modeller küçük resmi",
-    "index.projects.tutku_s_lite_game.desc": "Low poly grafiklere ve tycoon oyunlarına odaklanan, raylib kütüphanesi üzerinde geliştirdiğim bir oyun motoru.",
     "index.models.palm_tree.view_on_sketchfab": "Sketchfab'da gör",
     "index.models.low_poly_tofas.alt": "Low poly Tofaş araba modeli",
     "index.music.thumbnail_alt": "Müzik küçük resmi",
