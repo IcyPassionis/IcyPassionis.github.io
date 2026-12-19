@@ -11,6 +11,21 @@
     aspect-ratio: 1000 / 544;
 }
 
+/* Model renders are transparent AVIFs; one flat mid-tone violet backdrop
+   behind every card (no gradient) so dark and light models both read:
+   dark models (CoconutPalm, Wooden House) sit darker than the field,
+   light models (Street Light, Low Poly Tofas, Bread Tree B) lighter.
+   Also used by the three model cards on index.html (#models). */
+#models-page .project-thumbnail,
+#models .project-thumbnail {
+    background-color: hsla(259, 28%, 46%, 0.9);
+}
+
+#models-page .project-thumbnail img,
+#models .project-thumbnail img {
+    object-fit: contain;
+}
+
 /* Row of round icon links under the title. */
 .model-links {
     display: flex;
