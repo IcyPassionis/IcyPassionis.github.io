@@ -96,6 +96,11 @@ window.I18N.en = {
     "models.page.rock_medium_b.alt": "Medium Rock B Model",
     "models.page.rock_small_a.title": "Small Rock A",
     "models.page.rock_small_a.alt": "Small Rock A Model",
+    "models.viewer.open": "Open 3D viewer",
+    "models.viewer.close": "Close 3D viewer",
+    "models.viewer.loading": "Loading 3D model...",
+    "models.viewer.hint": "Drag to rotate, scroll or pinch to zoom",
+    "models.viewer.error": "Could not load the 3D model. Please try again later.",
 
     // ---- music ----
     "music.page.intro": "I'm a music composer. I mostly compose dark ambient, ambient musics. Music is my most-loved hobby, I make musics when I need to relax and throw emotions.",

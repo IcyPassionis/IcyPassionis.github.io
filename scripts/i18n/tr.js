@@ -96,6 +96,11 @@ window.I18N.tr = {
     "models.page.rock_medium_b.alt": "Orta boy kaya modeli, B varyantı",
     "models.page.rock_small_a.title": "Küçük Kaya A",
     "models.page.rock_small_a.alt": "Küçük kaya modeli, A varyantı",
+    "models.viewer.open": "3D görüntüleyiciyi aç",
+    "models.viewer.close": "3D görüntüleyiciyi kapat",
+    "models.viewer.loading": "3D model yükleniyor...",
+    "models.viewer.hint": "Sürükleyerek döndür, kaydırarak yakınlaştır",
+    "models.viewer.error": "3D model yüklenemedi. Biraz sonra tekrar dene.",
 
     // ---- music ----
     "music.page.intro": "Müzik besteliyorum, çoğunlukla dark ambient ve ambient. En sevdiğim hobi müzik; rahatlamam ya da duygularımı boşaltmam gerektiğinde müzik yaparım.",

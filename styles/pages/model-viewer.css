@@ -1,0 +1,239 @@
+/* ===== 3D model viewer dialog (pages/model.html) =====
+   Follows design.md: flat colors only (no gradients, no backdrop blur,
+   no neon glow), keycap inset bottom border on the panel, deep
+   purple-black text shadows on light text, lavender-glass controls. */
+
+/* Scroll lock while the dialog is open. */
+html.model-viewer-locked,
+body.model-viewer-locked {
+    overflow: hidden;
+}
+
+dialog.model-viewer {
+    width: min(92vw, 880px);
+    max-width: 880px;
+    max-height: 92vh;
+    margin: auto;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--primary-text-color);
+    overflow: auto;
+    font-family: inherit;
+}
+
+/* Flat night-glass backdrop — no blur, matching design.md's flat rule for this dialog. */
+dialog.model-viewer::backdrop {
+    background-color: hsla(262, 34%, 8%, 0.88);
+}
+
+/* Keycap panel: inset bottom border recipe (design.md §3). */
+.model-viewer-panel {
+    background-color: hsla(262, 30%, 16%, 0.92);
+    border-radius: 1rem;
+    border-style: inset;
+    border-width: 0 0 0.75rem 0;
+    border-color: hsla(259, 50%, 58%, 0.35);
+    box-shadow: 0 12px 32px hsla(0, 0%, 0%, 0.5);
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.model-viewer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.model-viewer-title {
+    font-size: 1.5rem;
+    margin: 0;
+    font-weight: 700;
+    color: var(--primary-text-color);
+    text-shadow: 1px 2px 15px hsla(258, 45%, 5%, 0.9);
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* 44px lavender-glass circle, same recipe as the lightbox/social buttons. */
+.model-viewer-close {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    border: 0;
+    padding: 0;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(214, 199, 249, 0.14);
+    color: var(--primary-text-color);
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.model-viewer-close:hover {
+    background-color: rgba(214, 199, 249, 0.28);
+    transform: translateY(-2px);
+}
+
+.model-viewer-close:focus-visible {
+    outline: 2px solid hsl(258, 82%, 88%);
+    outline-offset: 2px;
+}
+
+/* Stage: same flat mid-tone violet backdrop as the model card thumbnails. */
+.model-viewer-stage {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: hsla(259, 28%, 46%, 0.9);
+    user-select: none;
+}
+
+.model-viewer-poster {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    pointer-events: none;
+}
+
+.model-viewer-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    touch-action: none;
+    cursor: grab;
+}
+
+.model-viewer-canvas:active {
+    cursor: grabbing;
+}
+
+/* While loading/failed the canvas stays hidden and the poster shows. */
+.model-viewer-stage:not(.model-viewer-ready) .model-viewer-canvas {
+    display: none;
+}
+
+/* Once ready the poster steps aside for the live canvas. */
+.model-viewer-stage.model-viewer-ready .model-viewer-poster {
+    display: none;
+}
+
+.model-viewer-status {
+    position: absolute;
+    left: 50%;
+    bottom: 0.75rem;
+    transform: translateX(-50%);
+    margin: 0;
+    max-width: calc(100% - 1.5rem);
+    padding: 0.4rem 0.75rem;
+    border-radius: 8px;
+    background-color: hsla(262, 30%, 16%, 0.92);
+    color: var(--primary-text-color);
+    font-size: var(--text-size-small);
+    font-weight: 500;
+    text-align: center;
+    text-shadow: 1px 2px 10px hsla(258, 45%, 5%, 0.9);
+}
+
+.model-viewer-stage.model-viewer-ready .model-viewer-status {
+    display: none;
+}
+
+.model-viewer-hint {
+    margin: 0;
+    text-align: center;
+    color: var(--secondary-text-color);
+    font-size: var(--text-size-small);
+    text-shadow: 1px 2px 10px hsla(258, 45%, 5%, 0.9);
+}
+
+/* ===== Card trigger styling ===== */
+
+/* Buttons must not inherit link-ish or default button styling. */
+button.model-link {
+    border: 0;
+    padding: 0;
+    font: inherit;
+    cursor: pointer;
+}
+
+/* The thumbnail wrapper became a button; keep the background from the
+   existing #models-page .project-thumbnail rule and reset the rest. */
+.model-viewer-trigger.project-thumbnail {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    cursor: pointer;
+    font: inherit;
+}
+
+.model-viewer-trigger.project-thumbnail img {
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.model-viewer-trigger.project-thumbnail:hover img {
+    transform: scale(1.03);
+}
+
+.model-viewer-trigger:focus-visible {
+    outline: 2px solid hsl(258, 82%, 88%);
+    outline-offset: -2px;
+}
+
+.model-link.model-viewer-trigger:focus-visible {
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .model-viewer-trigger.project-thumbnail img,
+    .model-viewer-close {
+        transition: none;
+    }
+
+    .model-viewer-trigger.project-thumbnail:hover img {
+        transform: none;
+    }
+}
+
+/* ===== Breakpoints (design.md §9) ===== */
+
+@media (max-width: 650px) {
+    .model-viewer-panel {
+        padding: 1rem;
+        gap: 0.6rem;
+    }
+
+    .model-viewer-title {
+        font-size: 1.25rem;
+    }
+
+    .model-viewer-stage {
+        aspect-ratio: 4 / 3;
+    }
+}
+
+@media (max-width: 420px) {
+    .model-viewer-panel {
+        padding: 0.85rem;
+    }
+}
+
+@media (max-height: 560px) and (orientation: landscape) {
+    .model-viewer-stage {
+        aspect-ratio: 21 / 9;
+    }
+}
